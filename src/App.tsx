@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { 
   getStoredProfile, 
   saveStoredProfile, 
@@ -543,6 +544,9 @@ export default function App() {
           isBn={isBn}
         />
       )}
+
+      {/* Vercel Speed Insights */}
+      <SpeedInsights />
 
     </div>
   );
