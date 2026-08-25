@@ -1,0 +1,11 @@
+{
+  "name": "Duty & Expense Tracker Pro",
+  "description": "Mobile-First Duty, Overtime & Daily Expense Management Web App with Google Sheets & Apps Script backend integration, PIN lock, charts, PDF export, and WhatsApp sharing.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
