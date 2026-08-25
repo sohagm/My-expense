@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { 
   getStoredProfile, 
   saveStoredProfile, 
@@ -543,6 +544,9 @@ export default function App() {
           isBn={isBn}
         />
       )}
+
+      {/* Vercel Web Analytics */}
+      <Analytics />
 
     </div>
   );
